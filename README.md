@@ -1,7 +1,7 @@
-### <div align="center">I'm Yakîn, a junior developer 👨‍💻 working remotely since 2023 🚀</div>  
+### <div align="center">I'm Yakîn, a developer and an AI integrate 👨‍💻 working remotely since 2023 🚀</div>  
   
 
-- 🔭 I’m currently working on We.Code  
+- 🔭 I’m currently working on NOX 360  
   
 
 - 🌱 I’m currently learning programming languages  
